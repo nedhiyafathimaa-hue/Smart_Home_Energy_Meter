@@ -107,7 +107,7 @@ Live Simulation: https://mokxi.com/p/0uzD8S2DBh6hglf-?utm_source=share&utm_mediu
 
 The complete Arduino source code is available in this repository.
 
-File: `smart_energy_meter.ino`
+
 
 ## 12. Applications
 
